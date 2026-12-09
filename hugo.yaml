@@ -1,12 +1,12 @@
 baseURL: https://ick0811.github.io/
 locale: zh-cn
-title: ick0811 的笔记
+title: 抱月ほうげつ 的笔记
 
 theme: PaperMod
 
 params:
   homeInfoParams:
-    Title: "Hi, 这里是 ick0811 的笔记"
+    Title: "Hi, 这里是 抱月ほうげつ 的笔记"
     Content: 记录学习与思考的地方
   socialIcons:
     - name: github
